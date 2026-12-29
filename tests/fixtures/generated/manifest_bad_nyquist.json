@@ -1,0 +1,9 @@
+{
+  "modality": "vibration",
+  "subject_id": "SYNTH-0001",
+  "acquired_utc": "2026-12-20T17:05:00Z",
+  "calibration_ref": "SYNTH-CAL-01",
+  "mounting_method": "stud_mount_iso5348",
+  "sample_rate_hz": 1000.0,
+  "antialias_cutoff_hz": 650.0
+}

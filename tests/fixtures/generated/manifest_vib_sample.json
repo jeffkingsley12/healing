@@ -1,0 +1,20 @@
+{
+  "modality": "vibration",
+  "subject_id": "SYNTH-0001",
+  "session_id": "SES-01",
+  "protocol_id": "HBME-P2-SYNTH",
+  "consent_ref": "SYNTHETIC-FIXTURE",
+  "acquired_utc": "2026-12-20T17:05:00Z",
+  "device_model": "Synthetic-Accel-Generator",
+  "device_id_token": "ACC-01",
+  "calibration_ref": "SYNTH-CAL-01",
+  "calibration_date": "2026-12-01",
+  "calibration_scale": 1.0,
+  "calibration_offset": 0.0,
+  "body_site_code": "BENCH",
+  "mounting_method": "stud_mount_iso5348",
+  "orientation_note": "+z vertical",
+  "sample_rate_hz": 1000.0,
+  "sensor_bandwidth_hz": 450.0,
+  "antialias_cutoff_hz": 400.0
+}

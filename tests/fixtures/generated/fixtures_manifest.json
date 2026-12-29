@@ -1,0 +1,154 @@
+{
+  "schema": "hbme.synthetic_fixtures.v0.1",
+  "fingerprints": [
+    {
+      "file": "fp_grating_0deg_500ppi.png",
+      "freq_cyc_per_px": 0.125,
+      "angle_deg": 0.0,
+      "ppi_x": 500.0,
+      "ppi_y": 500.0,
+      "expected_valid_fraction": 1.0,
+      "source_has_phys": true
+    },
+    {
+      "file": "fp_grating_37deg_500ppi.png",
+      "freq_cyc_per_px": 0.11,
+      "angle_deg": 37.0,
+      "ppi_x": 500.0,
+      "ppi_y": 500.0,
+      "expected_valid_fraction": 1.0,
+      "source_has_phys": true
+    },
+    {
+      "file": "fp_grating_90deg_500ppi.png",
+      "freq_cyc_per_px": 0.15,
+      "angle_deg": 90.0,
+      "ppi_x": 500.0,
+      "ppi_y": 500.0,
+      "expected_valid_fraction": 1.0,
+      "source_has_phys": true
+    },
+    {
+      "file": "fp_grating_132deg_1000ppi.png",
+      "freq_cyc_per_px": 0.125,
+      "angle_deg": 132.0,
+      "ppi_x": 1000.0,
+      "ppi_y": 1000.0,
+      "expected_valid_fraction": 1.0,
+      "source_has_phys": true
+    },
+    {
+      "file": "fp_unknown_scale.pgm",
+      "freq_cyc_per_px": 0.125,
+      "angle_deg": 60.0,
+      "ppi_x": null,
+      "ppi_y": null,
+      "expected_valid_fraction": 1.0,
+      "source_has_phys": false
+    },
+    {
+      "file": "fp_half_blank.png",
+      "freq_cyc_per_px": 0.125,
+      "angle_deg": 25.0,
+      "ppi_x": 500.0,
+      "ppi_y": 500.0,
+      "expected_valid_fraction_range": [
+        0.1,
+        0.9
+      ],
+      "source_has_phys": true
+    },
+    {
+      "file": "fp_blank.png",
+      "freq_cyc_per_px": null,
+      "angle_deg": null,
+      "ppi_x": 500.0,
+      "ppi_y": 500.0,
+      "expected_valid_fraction": 0.0,
+      "source_has_phys": true
+    },
+    {
+      "file": "fp_noisy_52deg.png",
+      "freq_cyc_per_px": 0.13,
+      "angle_deg": 52.0,
+      "ppi_x": 500.0,
+      "ppi_y": 500.0,
+      "expected_valid_fraction": 1.0,
+      "source_has_phys": true
+    }
+  ],
+  "vibrations": [
+    {
+      "file": "vib_3axis_m_s2.csv",
+      "sample_rate_hz": 1000.0,
+      "units": "m/s2",
+      "channels": [
+        "ax",
+        "ay",
+        "az"
+      ],
+      "segment_length": 1024,
+      "window": "hann",
+      "detrend": "mean",
+      "expected_peaks_hz": [
+        25.0,
+        62.5,
+        120.0
+      ],
+      "expected_rms_ch0": 1.414213562373095
+    },
+    {
+      "file": "vib_1axis_g.csv",
+      "sample_rate_hz": 1000.0,
+      "units": "g",
+      "channels": [
+        "ax"
+      ],
+      "segment_length": 1024,
+      "window": "hann",
+      "detrend": "mean",
+      "expected_peaks_hz": [
+        40.0
+      ],
+      "expected_rms_ch0": 1.7335871789307638
+    }
+  ],
+  "negative_cases": [
+    {
+      "kind": "vibration",
+      "file": "neg_nan.csv",
+      "reason": "NaN sample"
+    },
+    {
+      "kind": "vibration",
+      "file": "neg_quoted.csv",
+      "reason": "quoted CSV"
+    },
+    {
+      "kind": "vibration",
+      "file": "neg_nonmono.csv",
+      "reason": "non-monotonic timestamp"
+    },
+    {
+      "kind": "fingerprint",
+      "file": "neg_bad_image.pgm",
+      "reason": "truncated PGM"
+    }
+  ],
+  "phase2": {
+    "whorl_file": "fp_curved_whorl_500ppi.png",
+    "spiral_file": "fp_archimedean_spiral_500ppi.png",
+    "spiral_arms": 1,
+    "arch_file": "fp_curved_arch_500ppi.png",
+    "curved_f0": 0.115,
+    "arch_amp": 45.0,
+    "arch_sigma": 80.0,
+    "clipped_fp_file": "fp_degraded_clipped.png",
+    "static_cal_ok_file": "vib_static_cal_ok.csv",
+    "static_cal_bad_file": "vib_static_cal_bad.csv",
+    "clipped_vib_file": "vib_clipped_dropout.csv",
+    "manifest_fp": "manifest_fp_sample.json",
+    "manifest_vib": "manifest_vib_sample.json",
+    "manifest_bad_nyquist": "manifest_bad_nyquist.json"
+  }
+}

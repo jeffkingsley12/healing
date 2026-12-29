@@ -1,0 +1,27 @@
+# Third-Party Notices
+
+## KissFFT
+- Version: 131.2.0
+- Commit: 7bce4153c6bc8aba2db0e889e576f9d00505cbe1
+- Upstream: https://github.com/mborgerding/kissfft
+- Copyright: Copyright (c) 2003-2010 Mark Borgerding. All rights reserved.
+- License: SPDX-License-Identifier: BSD-3-Clause
+- Location: `third_party/kissfft/`
+- Vendored files: `kiss_fft.c`, `kiss_fft.h`, `_kiss_fft_guts.h`, `kiss_fftr.c`,
+  `kiss_fftr.h`, `kiss_fft_log.h`, `COPYING`, `README.md`.
+- See `third_party/kissfft/COPYING` and https://opensource.org/license/bsd-3-clause.
+
+## libpng
+- Linked as a system shared library via `find_package(PNG REQUIRED)`.
+- Upstream: https://www.libpng.org/pub/png/libpng.html
+- License: libpng License (zlib/libpng-style permissive license).
+- Security requirement: Upstream libpng 1.6.59 addresses `CVE-2026-46675`
+  (https://github.com/pnggroup/libpng/security/advisories/GHSA-qvg3-h654-xq3j).
+  CMake enforces `libpng >= 1.6.59` or a verified patched distribution package.
+- Verified Debian 13 distribution status: `libpng16 (1.6.48-1+deb13u6)`
+  explicitly backports the fix for `CVE-2026-46675` (along with `CVE-2026-34757`,
+  `CVE-2026-33416`, `CVE-2026-33636`, `CVE-2026-25646`, `CVE-2026-22801`,
+  `CVE-2026-22695`, and 2025 advisories) per
+  `/usr/share/doc/libpng16-16t64/changelog.Debian.gz`.
+- `hbme info` reports both the runtime `libpng` version string and the
+  build-time verified security status.

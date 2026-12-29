@@ -1,0 +1,13 @@
+{
+  "modality": "fingerprint",
+  "subject_id": "SYNTH-0001",
+  "session_id": "SES-01",
+  "protocol_id": "HBME-P2-SYNTH",
+  "consent_ref": "SYNTHETIC-FIXTURE",
+  "acquired_utc": "2026-12-20T17:00:00Z",
+  "device_model": "Synthetic-Grating-Generator",
+  "device_id_token": "GEN-01",
+  "calibration_ref": "EXACT-PPI",
+  "ppi_x": 500.0,
+  "ppi_y": 500.0
+}
